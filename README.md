@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=850&height=55&lines=BOOTING+TURKI%27S+SECURITY+NODE...;SOC+%2F+DFIR+%2F+NETWORK+SECURITY;INVESTIGATE+%E2%80%A2+DETECT+%E2%80%A2+RESPOND" alt="Security Node"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=TURKI+AL-HADDAD;CYBERSECURITY+STUDENT;SOC+%7C+DFIR+%7C+NETWORK+SECURITY" alt="Turki Al-Haddad"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-38BDF8?style=flat-square&labelColor=0B1120"/>
-<img src="https://img.shields.io/badge/MODE-DEFENSIVE-22C55E?style=flat-square&labelColor=0B1120"/>
-<img src="https://komarev.com/ghpvc/?username=tutu-505&label=VISITORS&color=38BDF8&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=tutu-505&label=PROFILE+VIEWS&color=38BDF8&style=for-the-badge" alt="Profile Views"/>
 
 </div>
 
@@ -15,244 +13,234 @@
 <div align="center">
 
 ```text
-╔════════════════════════════════════════════════════════════════════╗
-║                                                                    ║
-║                     T U R K I   A L - H A D D A D                 ║
-║                                                                    ║
-║                  CYBERSECURITY STUDENT                             ║
-║                                                                    ║
-║             SOC  •  DFIR  •  NETWORK SECURITY                     ║
-║                                                                    ║
-╚════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║                         SECURITY NODE                                ║
+║                                                                      ║
+║   [ SOC ]              [ DFIR ]              [ NETWORK SECURITY ]   ║
+║                                                                      ║
+║   MONITORING           INVESTIGATION          TRAFFIC ANALYSIS       ║
+║   DETECTION            FORENSICS              DEFENSE                ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-# `01 // SYSTEM_IDENTITY`
+## `01 / IDENTITY`
 
-```text
+```bash
 turki@security-node:~$ whoami
-
-┌───────────────────────────────────────────────────────────────┐
-│                                                               │
-│  Name       : Turki                                           │
-│  Role       : Cybersecurity Student                           │
-│  Focus      : SOC / DFIR / Network Security                   │
-│  Environment: Windows / Linux / Virtual Labs                  │
-│                                                               │
-│  Mission                                                       │
-│  ───────                                                       │
-│  Learn how attacks happen, understand the artifacts they      │
-│  leave behind, and build defensive systems capable of         │
-│  detecting and investigating them.                            │
-│                                                               │
-└───────────────────────────────────────────────────────────────┘
 ```
 
-I'm focused on **defensive cybersecurity**, with a particular interest in **Security Operations, Digital Forensics, Incident Response, network analysis, and malware investigation**.
+> Cybersecurity student focused on **SOC Operations, Digital Forensics,
+> Incident Response, Network Security, and Malware Analysis**.
 
-Most of my learning happens through practical labs, virtual environments, packet analysis, logs, Windows artifacts, and security tooling.
+```text
+┌────────────────────────────────────────────────────────────┐
+│                                                            │
+│  ROLE        Cybersecurity Student                         │
+│  FOCUS       SOC / DFIR / Network Security                 │
+│  INTERESTS   Threat Hunting / Malware Analysis             │
+│  ENVIRONMENT Windows / Linux / Virtual Labs                │
+│                                                            │
+└────────────────────────────────────────────────────────────┘
+```
+
+```bash
+turki@security-node:~$ cat mission.txt
+
+Investigate what happened.
+Understand how it happened.
+Detect it earlier.
+Respond effectively.
+Learn from every incident.
+```
 
 ---
 
-# `02 // CURRENT_OPERATIONS`
+## `02 / CURRENT OPERATIONS`
 
 <div align="center">
 
-| STATUS | OPERATION             |   STATE  |
-| :----: | --------------------- | :------: |
-|   🟢   | Security Operations   |  ACTIVE  |
-|   🟢   | Digital Forensics     |  ACTIVE  |
-|   🟢   | Network Security      |  ACTIVE  |
-|   🟡   | Threat Hunting        | LEARNING |
-|   🟡   | Malware Analysis      | LEARNING |
-|   🟡   | Detection Engineering | LEARNING |
+| Operation                |    Status   |
+| :----------------------- | :---------: |
+| 🛡️ SOC Operations       |  🟢 ACTIVE  |
+| 🔎 Digital Forensics     |  🟢 ACTIVE  |
+| 🌐 Network Security      |  🟢 ACTIVE  |
+| 🎯 Threat Hunting        | 🟡 LEARNING |
+| 🦠 Malware Analysis      | 🟡 LEARNING |
+| ⚙️ Detection Engineering | 🟡 LEARNING |
 
 </div>
 
-```text
-turki@security-node:~$ ps --security
-
-PID      PROCESS                         STATUS
-─────    ────────────────────────────    ─────────
-001      SOC_MONITOR                     RUNNING
-002      DFIR_ENGINE                     RUNNING
-003      NETWORK_ANALYSIS                RUNNING
-004      THREAT_HUNTING                  LEARNING
-005      MALWARE_ANALYSIS                LEARNING
-006      DETECTION_ENGINEERING           LEARNING
-```
-
 ---
 
-# `03 // SECURITY_STACK`
+## `03 / SECURITY STACK`
+
+### `SOC & DFIR`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Wireshark-0B1120?style=for-the-badge&logo=wireshark&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Wazuh-0B1120?style=for-the-badge&logo=wazuh&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Splunk-0B1120?style=for-the-badge&logo=splunk&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/ELK-0B1120?style=for-the-badge&logo=elastic&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Nessus-0B1120?style=for-the-badge&logo=tenable&logoColor=38BDF8"/>
+
+</div>
 
 ### `NETWORK`
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cisco,wireshark,linux,windows&theme=dark" />
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cisco-0B1120?style=for-the-badge&logo=cisco&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GNS3-0B1120?style=for-the-badge&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-0B1120?style=for-the-badge&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/DNS-0B1120?style=for-the-badge&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/VPN-0B1120?style=for-the-badge&logoColor=38BDF8"/>
+
+</div>
+
+### `SYSTEMS & VIRTUALIZATION`
 
 <div align="center">
 
-`TCP/IP`   `DNS`   `DHCP`   `VPN`   `Firewalls`   `IDS/IPS`   `Packet Analysis`
+<img src="https://img.shields.io/badge/Windows-0B1120?style=for-the-badge&logo=windows&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Linux-0B1120?style=for-the-badge&logo=linux&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Kali-0B1120?style=for-the-badge&logo=kalilinux&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/VMware-0B1120?style=for-the-badge&logo=vmware&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/VirtualBox-0B1120?style=for-the-badge&logo=virtualbox&logoColor=38BDF8"/>
+
+</div>
+
+### `PROGRAMMING`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Bash-0B1120?style=for-the-badge&logo=gnubash&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/PowerShell-0B1120?style=for-the-badge&logo=powershell&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Git-0B1120?style=for-the-badge&logo=git&logoColor=38BDF8"/>
 
 </div>
 
 ---
 
-### `SOC / DFIR`
+## `04 / SECURITY LABS`
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/Wazuh-0F172A?style=for-the-badge&logo=wazuh&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Splunk-0F172A?style=for-the-badge&logo=splunk&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/ELK-0F172A?style=for-the-badge&logo=elastic&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/Nessus-0F172A?style=for-the-badge&logo=tenable&logoColor=38BDF8"/>
-<img src="https://img.shields.io/badge/OpenVAS-0F172A?style=for-the-badge&logoColor=38BDF8"/>
-
-</p>
+```text
+                         SECURITY LAB
+                              │
+              ┌───────────────┼───────────────┐
+              │               │               │
+              ▼               ▼               ▼
+          ┌───────┐       ┌───────┐       ┌───────┐
+          │  SOC  │       │ DFIR  │       │  NET  │
+          └───┬───┘       └───┬───┘       └───┬───┘
+              │               │               │
+              ▼               ▼               ▼
+           SIEM             Memory          Wireshark
+           Logs             Artifacts       GNS3
+           Alerts           Timeline        IDS/IPS
+           Detection        Evidence        Firewalls
+```
 
 ---
 
-### `DEVELOPMENT`
+## `05 / FEATURED PROJECTS`
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,git,github&theme=dark" />
-</p>
+### `TRAPWALL DFIR`
+
+**Honeypot-Driven Ransomware Detection & Automated Incident Response**
+
+```text
+ATTACK
+   │
+   ▼
+HONEYPOT
+   │
+   ▼
+DETECTION
+   │
+   ├───────────────┐
+   ▼               ▼
+FILE ACTIVITY   PROCESS ACTIVITY
+   │               │
+   └───────┬───────┘
+           ▼
+      FORENSICS
+           │
+           ▼
+       RESPONSE
+```
+
+**Focus:** Ransomware Detection • Honeypots • DFIR • Incident Response
 
 ---
 
-# `04 // SECURITY_LABS`
+### `GRID-SHIELD`
+
+**Active Cyber-Physical Defense & Automated DFIR for Electrical Substations**
+
+```text
+        OT / ICS
+           │
+     ┌─────┴─────┐
+     ▼           ▼
+  OpenPLC    Modbus TCP
+     │           │
+     └─────┬─────┘
+           ▼
+       DETECTION
+           │
+      ┌────┴────┐
+      ▼         ▼
+ DECEPTION   ISOLATION
+      │         │
+      └────┬────┘
+           ▼
+       AUTOMATED DFIR
+           │
+           ▼
+        DASHBOARD
+```
+
+**Focus:** OT/ICS • Modbus • Network Defense • DFIR • Segmentation
+
+---
+
+## `06 / CURRENTLY LEARNING`
+
+```text
+[██████████████░░░░░░] Incident Response
+
+[█████████████░░░░░░░] Digital Forensics
+
+[███████████░░░░░░░░░] Malware Analysis
+
+[██████████░░░░░░░░░░] Detection Engineering
+
+[█████████████░░░░░░░] MITRE ATT&CK
+
+[██████████████░░░░░░] SIEM / SOC Operations
+
+[█████████░░░░░░░░░░░] Python for Cybersecurity
+
+[████████░░░░░░░░░░░░] Windows Internals
+```
+
+---
+
+# `07 / GITHUB TELEMETRY`
 
 <div align="center">
 
-```text
-┌──────────────────────────┐     ┌──────────────────────────┐
-│                          │     │                          │
-│       SOC LAB            │     │       DFIR LAB           │
-│                          │     │                          │
-│  SIEM                   │     │  Evidence Collection     │
-│  Log Analysis           │     │  Windows Artifacts       │
-│  Detection              │     │  Memory Analysis         │
-│  Threat Hunting         │     │  Timeline Analysis       │
-│                          │     │  Incident Response       │
-└──────────────────────────┘     └──────────────────────────┘
+<img src="https://github-readme-stats.vercel.app/api?username=tutu-505&show_icons=true&hide_border=true&theme=transparent&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" width="48%" />
 
-
-┌──────────────────────────┐     ┌──────────────────────────┐
-│                          │     │                          │
-│    NETWORK LAB           │     │     MALWARE LAB           │
-│                          │     │                          │
-│  GNS3                   │     │  Static Analysis         │
-│  Wireshark              │     │  Behavioral Analysis     │
-│  Routing                │     │  Indicators               │
-│  Firewalls              │     │  Investigation            │
-└──────────────────────────┘     └──────────────────────────┘
-```
-
-</div>
-
----
-
-# `05 // FEATURED_PROJECTS`
-
-### `TRAPWALL_DFIR`
-
-> Honeypot-Driven Ransomware Detection & Automated Incident Response
-
-```text
-                    ┌───────────────┐
-                    │    ATTACK     │
-                    └───────┬───────┘
-                            │
-                            ▼
-                    ┌───────────────┐
-                    │    HONEYPOT   │
-                    └───────┬───────┘
-                            │
-                ┌───────────┴───────────┐
-                ▼                       ▼
-         File Activity            Process Activity
-                │                       │
-                └───────────┬───────────┘
-                            ▼
-                    ┌───────────────┐
-                    │   DETECTION   │
-                    └───────┬───────┘
-                            ▼
-                    ┌───────────────┐
-                    │     DFIR      │
-                    └───────┬───────┘
-                            ▼
-                    ┌───────────────┐
-                    │   RESPONSE    │
-                    └───────────────┘
-```
-
----
-
-### `GRID_SHIELD`
-
-> Cyber-Physical Defense & Automated DFIR for Electrical Substations
-
-```text
-             OT / ICS ENVIRONMENT
-                      │
-          ┌───────────┴───────────┐
-          │                       │
-       OpenPLC                Modbus TCP
-          │                       │
-          └───────────┬───────────┘
-                      ▼
-               ┌─────────────┐
-               │  DETECTION  │
-               └──────┬──────┘
-                      │
-             ┌────────┴────────┐
-             ▼                 ▼
-        DECEPTION          ISOLATION
-             │                 │
-             └────────┬────────┘
-                      ▼
-                AUTOMATED DFIR
-                      │
-                      ▼
-                  DASHBOARD
-```
-
----
-
-# `06 // LEARNING_QUEUE`
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                     LEARNING QUEUE                           │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│  [01] ███████████████░░░  Incident Response                 │
-│  [02] ████████████░░░░░░  Digital Forensics                 │
-│  [03] ██████████░░░░░░░░  Malware Analysis                  │
-│  [04] █████████░░░░░░░░░  Detection Engineering              │
-│  [05] █████████████░░░░░  MITRE ATT&CK                      │
-│  [06] ████████████░░░░░░  SIEM / SOC Operations              │
-│  [07] ████████░░░░░░░░░░  Python for Security               │
-│  [08] ███████░░░░░░░░░░░  Windows Internals                 │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-```
-
----
-
-# `07 // GITHUB_TELEMETRY`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=tutu-505&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&ring_color=38BDF8" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tutu-505&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" width="40%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tutu-505&layout=compact&hide_border=true&theme=transparent&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" width="40%" />
 
 </div>
 
@@ -260,58 +248,75 @@ PID      PROCESS                         STATUS
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=tutu-505&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" />
+<img src="https://streak-stats.demolab.com?user=tutu-505&theme=dark&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" width="70%" />
 
 </div>
 
 ---
 
-# `08 // CONTRIBUTION_MATRIX`
+# `08 / ACTIVITY GRAPH`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tutu-505&bg_color=0B1120&color=CBD5E1&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="96%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tutu-505&bg_color=0B1120&color=CBD5E1&line=38BDF8&point=FFFFFF&area_color=38BDF8&area=true&hide_border=true" width="96%" />
 
 </div>
 
 ---
 
-# `09 // OPERATOR_PRINCIPLES`
+# `09 / CONTRIBUTION SNAKE`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/tutu-505/tutu-505/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+# `10 / SECURITY MINDSET`
 
 <div align="center">
 
 ```text
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│       OBSERVE        →        UNDERSTAND                    │
-│          ↓                         ↓                         │
-│       DETECT         →        INVESTIGATE                   │
-│          ↓                         ↓                         │
-│       CONTAIN        →        RESPOND                       │
-│          ↓                         ↓                         │
-│                    LEARN AGAIN                              │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+        OBSERVE
+           │
+           ▼
+        DETECT
+           │
+           ▼
+      INVESTIGATE
+           │
+           ▼
+       CONTAIN
+           │
+           ▼
+        RESPOND
+           │
+           ▼
+         LEARN
+           │
+           └───────────────► REPEAT
 ```
 
 </div>
 
-> **Logs are evidence. Packets are clues. Artifacts tell the story.**
+> **Understand the evidence before making the decision.**
 
 ---
 
-# `10 // CONTACT`
+# `11 / CONNECT`
 
 <div align="center">
 
 <a href="https://github.com/tutu-505">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-tutu--505-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
-<!-- Replace the URL below with your real LinkedIn -->
+<!-- Replace with your real LinkedIn URL -->
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
 </div>
@@ -321,13 +326,17 @@ PID      PROCESS                         STATUS
 <div align="center">
 
 ```text
-turki@security-node:~$ exit
+turki@security-node:~$ systemctl status defender
 
-[+] Session closed.
-[+] Monitoring continues.
-[+] Stay curious. Stay defensive.
-
-                    🔐
+● defender.service - Defensive Security Operations
+     Loaded: loaded
+     Active: active (learning)
+     Threats: monitored
+     Evidence: collected
+     
+     Status: ONLINE
 ```
+
+### `Investigate • Detect • Respond • Improve`
 
 </div>
